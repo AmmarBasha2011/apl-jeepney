@@ -1,0 +1,20 @@
+{
+  "name": "jeepney",
+  "package": "jeepney",
+  "version": "1.0.0",
+  "title": "مكتبة jeepney للغة APL",
+  "description": "مكتبة jeepney للغة APL. كلمات عربية للغة APL تلف حزمة jeepney.",
+  "entry": "jeepney_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "jeepney"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "jeepney"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-jeepney"
+}
